@@ -26,9 +26,16 @@ The local development server prints its URL in the terminal.
 pnpm typecheck
 pnpm lint
 pnpm build
+pnpm run build:vercel
 ```
 
 After a production build, the worker-compatible output is written to `dist/`.
+
+## Deployment
+
+- Production: <https://zinom-energies.vercel.app>
+- Vercel builds use the native Next.js pipeline configured in `vercel.json`.
+- The Vercel project is connected to the GitHub `main` branch for automatic production deployments.
 
 ## Project structure
 
@@ -37,6 +44,7 @@ After a production build, the worker-compatible output is written to `dist/`.
 - `components/` — interactive header and scroll-reveal primitive
 - `public/` — deployed logo and optimized website imagery
 - `.openai/hosting.json` — Sites project and deployment configuration
+- `vercel.json` — Vercel framework and production-build configuration
 
 ## Content and assets
 
