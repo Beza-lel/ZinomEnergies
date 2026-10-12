@@ -113,29 +113,33 @@ const reasons = [
 
 const leaders = [
   {
-    initials: "SZ",
     name: "Samson Kuhyop Zinom",
+    image: "/images/leadership/samson-kuhyop-zinom.jpeg",
+    alt: "Portrait of Samson Kuhyop Zinom",
     role: "Founder & Managing Director",
     bio: "A pharmacist, corporate financier and energy entrepreneur, Samson leads Zinom’s strategy, partnerships, capital and growth. His background spans downstream petroleum, haulage, corporate finance, healthcare and technology-led ventures.",
     expertise: "Strategy · Capital · Downstream energy",
   },
   {
-    initials: "JZ",
     name: "Joshua Yashim Zinom",
+    image: "/images/leadership/joshua-yashim-zinom.jpeg",
+    alt: "Portrait of Joshua Yashim Zinom",
     role: "Head, Business Development & Sales",
     bio: "Joshua is a commercial strategist and finance professional driving revenue growth, market development and customer partnerships across petroleum products, gas, haulage and energy services.",
     expertise: "Sales · Market strategy · Analytics",
   },
   {
-    initials: "EZ",
     name: "Emmanuel Alhamdu Zinom",
+    image: "/images/leadership/emmanuel-alhamdu-zinom.jpeg",
+    alt: "Portrait of Emmanuel Alhamdu Zinom",
     role: "Head, Health, Safety & Environment",
     bio: "A chemical engineer and HSE professional, Emmanuel sets the standards that protect people, customers, assets and communities across depots, stations and fleet operations.",
     expertise: "HSE systems · Risk · Compliance",
   },
   {
-    initials: "GZ",
     name: "Grace Togor Zinom",
+    image: "/images/leadership/grace-togor-zinom.jpeg",
+    alt: "Portrait of Grace Togor Zinom",
     role: "Head, Administration & Corporate Affairs",
     bio: "Grace anchors administration, governance and corporate affairs, overseeing records, reporting, regulatory documentation, stakeholder communication and community programmes.",
     expertise: "Governance · Administration · Community",
@@ -266,10 +270,10 @@ export default function Home() {
 
         <section id="leadership" className="section leadership-section anchor-section">
           <div className="shell">
-            <Reveal><SectionIntro label="OUR LEADERSHIP" title="Experience grounded in execution." body="A multidisciplinary team bringing together downstream energy, finance, commercial strategy, engineering, HSE and corporate administration." /></Reveal>
+            <Reveal><SectionIntro label="OUR LEADERSHIP" title={"Experience grounded in\u00a0execution."} body="A multidisciplinary team bringing together downstream energy, finance, commercial strategy, engineering, HSE and corporate administration." /></Reveal>
             <div className="leadership-list">
               {leaders.map((leader, index) => (
-                <Reveal key={leader.name} className="leader-row"><span className="leader-row__number">0{index + 1}</span><div className="leader-row__monogram" aria-hidden="true">{leader.initials}</div><div className="leader-row__identity"><h3>{leader.name}</h3><p>{leader.role}</p></div><p className="leader-row__bio">{leader.bio}</p><p className="leader-row__expertise">{leader.expertise}</p></Reveal>
+                <Reveal key={leader.name} className="leader-row"><span className="leader-row__number">0{index + 1}</span><Image className="leader-row__portrait" src={leader.image} alt={leader.alt} width={128} height={128} sizes="(max-width: 820px) 52px, 64px" /><div className="leader-row__identity"><h3>{leader.name}</h3><p>{leader.role}</p></div><p className="leader-row__bio">{leader.bio}</p><p className="leader-row__expertise">{leader.expertise}</p></Reveal>
               ))}
             </div>
           </div>

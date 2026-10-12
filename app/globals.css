@@ -245,7 +245,7 @@ h1, h2, h3, p { margin: 0; }
 .leadership-list { margin-top: 78px; border-top: 1px solid var(--line); }
 .leader-row { display: grid; min-height: 210px; grid-template-columns: 42px 72px minmax(220px, .8fr) 1.3fr 210px; align-items: center; gap: 26px; border-bottom: 1px solid var(--line); }
 .leader-row__number { color: #65736b; font-size: .67rem; }
-.leader-row__monogram { display: flex; width: 64px; height: 64px; align-items: center; justify-content: center; border: 1px solid #326247; border-radius: 50%; color: #80d7a7; }
+.leader-row__portrait { width: 64px; max-width: none; height: 64px; border: 1px solid #326247; border-radius: 50%; object-fit: cover; object-position: center 35%; }
 .leader-row__identity h3 { font-size: clamp(1.35rem, 2vw, 1.8rem); font-weight: 540; letter-spacing: -.03em; }
 .leader-row__identity p { margin-top: 7px; color: var(--gold); font-size: .67rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
 .leader-row__bio { color: #9eaaa3; font-size: .9rem; line-height: 1.65; }
@@ -348,7 +348,7 @@ footer { padding: 72px 0 26px; background: #050806; border-top: 1px solid var(--
   .capability-row p { grid-column: 3 / -1; }
   .capability-row__arrow { grid-column: 4; grid-row: 1; }
   .leader-row { grid-template-columns: 34px 58px 1fr; gap: 16px; padding: 32px 0; }
-  .leader-row__monogram { width: 52px; height: 52px; }
+  .leader-row__portrait { width: 52px; height: 52px; }
   .leader-row__bio, .leader-row__expertise { grid-column: 3; margin: 0; }
   .timeline { margin-top: 100px; }
   .contact-main { grid-template-columns: 1fr; }
@@ -391,9 +391,10 @@ footer { padding: 72px 0 26px; background: #050806; border-top: 1px solid var(--
   .reason-item h3 { margin-top: 24px; }
   .leader-row { grid-template-columns: 42px 1fr; }
   .leader-row__number { grid-column: 1; }
-  .leader-row__monogram { grid-column: 1; grid-row: 2; }
+  .leader-row__portrait { grid-column: 1; grid-row: 2; }
   .leader-row__identity { grid-column: 2; grid-row: 2; }
-  .leader-row__bio, .leader-row__expertise { grid-column: 2; }
+  .leader-row__bio { grid-column: 2; grid-row: 3; }
+  .leader-row__expertise { grid-column: 2; grid-row: 4; }
   .progress-section { min-height: 980px; }
   .progress-section__veil { background: rgba(5,10,7,.82); }
   .timeline { display: grid; grid-template-columns: 1fr; margin-top: 72px; border-top: 0; border-left: 1px solid rgba(255,255,255,.3); }
