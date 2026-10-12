@@ -163,7 +163,10 @@ export default function Home() {
           <div className="shell hero__content">
             <div className="hero__copy">
               <p className="eyebrow eyebrow--light">ZINOM ENERGIES LTD</p>
-              <h1 id="hero-title">Powering Progress <span>For Today and the Future</span></h1>
+              <h1 id="hero-title">
+                <span className="hero-title__primary">Powering Progress</span>
+                <span className="hero-title__secondary">For Today and the Future</span>
+              </h1>
               <p className="hero__lead">
                 An integrated Nigerian energy and logistics company — moving fuel and bulk cargo,
                 retailing through modern outlets, building cleaner gas infrastructure, and guiding
