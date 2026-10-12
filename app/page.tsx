@@ -19,6 +19,7 @@ import {
   Waves,
 } from "lucide-react";
 import Image from "next/image";
+import type { ReactNode } from "react";
 import { Reveal } from "@/components/reveal";
 import { SiteHeader } from "@/components/site-header";
 
@@ -146,7 +147,7 @@ const leaders = [
   },
 ];
 
-function SectionIntro({ label, title, body }: { label: string; title: string; body?: string }) {
+function SectionIntro({ label, title, body }: { label: string; title: ReactNode; body?: string }) {
   return (
     <div className="section-intro">
       <p className="eyebrow">{label}</p>
@@ -270,7 +271,7 @@ export default function Home() {
 
         <section id="leadership" className="section leadership-section anchor-section">
           <div className="shell">
-            <Reveal><SectionIntro label="OUR LEADERSHIP" title={"Experience grounded in\u00a0execution."} body="A multidisciplinary team bringing together downstream energy, finance, commercial strategy, engineering, HSE and corporate administration." /></Reveal>
+            <Reveal><SectionIntro label="OUR LEADERSHIP" title={<><span className="leadership-title__line">Experience grounded</span>{" "}<span className="leadership-title__line leadership-title__second">in execution.</span></>} body="A multidisciplinary team bringing together downstream energy, finance, commercial strategy, engineering, HSE and corporate administration." /></Reveal>
             <div className="leadership-list">
               {leaders.map((leader, index) => (
                 <Reveal key={leader.name} className="leader-row"><span className="leader-row__number">0{index + 1}</span><Image className="leader-row__portrait" src={leader.image} alt={leader.alt} width={128} height={128} sizes="(max-width: 820px) 52px, 64px" /><div className="leader-row__identity"><h3>{leader.name}</h3><p>{leader.role}</p></div><p className="leader-row__bio">{leader.bio}</p><p className="leader-row__expertise">{leader.expertise}</p></Reveal>

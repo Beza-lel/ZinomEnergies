@@ -241,6 +241,7 @@ h1, h2, h3, p { margin: 0; }
 /* Leadership */
 .leadership-section { background: var(--ink); }
 .leadership-section .section-intro h2 { color: white; }
+.leadership-title__second { white-space: nowrap; }
 .leadership-section .section-lead { color: var(--muted); }
 .leadership-list { margin-top: 78px; border-top: 1px solid var(--line); }
 .leader-row { display: grid; min-height: 210px; grid-template-columns: 42px 72px minmax(220px, .8fr) 1.3fr 210px; align-items: center; gap: 26px; border-bottom: 1px solid var(--line); }
@@ -300,6 +301,7 @@ footer { padding: 72px 0 26px; background: #050806; border-top: 1px solid var(--
 
 @media (min-width: 821px) {
   .hero-title__primary { white-space: nowrap; }
+  .leadership-title__line { display: block; }
   .leadership-section .section-intro,
   .leadership-section .section-intro h2 { max-width: 1060px; }
 }
