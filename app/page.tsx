@@ -235,7 +235,7 @@ export default function Home() {
           <div className="hero__veil" />
           <div className="shell hero__content">
             <div className="hero__copy">
-              <p className="eyebrow eyebrow--light hero__eyebrow">... Zinom Energies</p>
+              <p className="eyebrow eyebrow--light hero__eyebrow">Zinom Energies...</p>
               <h1 id="hero-title">
                 <span className="hero-title__primary">Powering Progress</span>
                 <span className="hero-title__secondary">For Today and the Future</span>
