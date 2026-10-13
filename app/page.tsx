@@ -24,11 +24,11 @@ import { Reveal } from "@/components/reveal";
 import { SiteHeader } from "@/components/site-header";
 
 const values = [
-  ["Safety First", "Zero compromise on people, product and the environment."],
-  ["Integrity", "Honest measures, fair prices and transparent dealings."],
-  ["Reliability", "Product delivered on time, every time."],
-  ["Innovation", "Smarter systems for a changing energy market."],
-  ["Sustainability", "Cleaner fuels and responsible growth."],
+  { title: "Safety First", description: "Zero compromise on people, product and the environment.", Icon: ShieldCheck },
+  { title: "Integrity", description: "Honest measures, fair prices and transparent dealings.", Icon: Check },
+  { title: "Reliability", description: "Product delivered on time, every time.", Icon: CircleGauge },
+  { title: "Innovation", description: "Smarter systems for a changing energy market.", Icon: Sparkles },
+  { title: "Sustainability", description: "Cleaner fuels and responsible growth.", Icon: Leaf },
 ];
 
 const businesses = [
@@ -114,15 +114,15 @@ const reasons = [
 
 const leaders = [
   {
-    name: "Samson Kuhyop Zinom",
+    name: "Samson Kuhyop",
     image: "/images/leadership/samson-kuhyop-zinom.jpeg",
     alt: "Portrait of Samson Kuhyop Zinom",
     role: "Founder & Managing Director",
-    bio: "A pharmacist, corporate financier and energy entrepreneur, Samson leads Zinom’s strategy, partnerships, capital and growth. His background spans downstream petroleum, haulage, corporate finance, healthcare and technology-led ventures.",
+    bio: "A Pharmacist, corporate financier, sales specialist, and energy entrepreneur, Samson leads Zinom’s strategy, partnerships, capital and growth. His background spans downstream petroleum, haulage, corporate finance, healthcare and technology-led ventures.",
     expertise: "Strategy · Capital · Downstream energy",
   },
   {
-    name: "Joshua Yashim Zinom",
+    name: "Joshua Yashim",
     image: "/images/leadership/joshua-yashim-zinom.jpeg",
     alt: "Portrait of Joshua Yashim Zinom",
     role: "Head, Business Development & Sales",
@@ -130,15 +130,15 @@ const leaders = [
     expertise: "Sales · Market strategy · Analytics",
   },
   {
-    name: "Emmanuel Alhamdu Zinom",
+    name: "Emmanuel Alhamdu",
     image: "/images/leadership/emmanuel-alhamdu-zinom.jpeg",
     alt: "Portrait of Emmanuel Alhamdu Zinom",
     role: "Head, Health, Safety & Environment",
-    bio: "A chemical engineer and HSE professional, Emmanuel sets the standards that protect people, customers, assets and communities across depots, stations and fleet operations.",
+    bio: "A Chemical Engineer and HSE professional, Emmanuel sets the standards that protect people, customers, assets and communities across depots, stations and fleet operations.",
     expertise: "HSE systems · Risk · Compliance",
   },
   {
-    name: "Grace Togor Zinom",
+    name: "Grace Togor",
     image: "/images/leadership/grace-togor-zinom.jpeg",
     alt: "Portrait of Grace Togor Zinom",
     role: "Head, Administration & Corporate Affairs",
@@ -167,13 +167,13 @@ export default function Home() {
           <div className="hero__veil" />
           <div className="shell hero__content">
             <div className="hero__copy">
-              <p className="eyebrow eyebrow--light">ZINOM ENERGIES LTD</p>
+              <p className="eyebrow eyebrow--light hero__eyebrow">... Zinom Energies</p>
               <h1 id="hero-title">
                 <span className="hero-title__primary">Powering Progress</span>
                 <span className="hero-title__secondary">For Today and the Future</span>
               </h1>
               <p className="hero__lead">
-                An integrated Nigerian energy and logistics company — moving fuel and bulk cargo,
+                An integrated energy and logistics company — moving fuel and bulk cargo,
                 retailing through modern outlets, building cleaner gas infrastructure, and guiding
                 smarter energy choices.
               </p>
@@ -195,7 +195,7 @@ export default function Home() {
           <div className="shell">
             <Reveal>
               <div className="about-grid">
-                <SectionIntro label="WHO WE ARE" title="Energy that moves Nigeria forward." body="Zinom connects logistics, retail distribution, gas infrastructure and advisory to support households, transport operators, businesses and communities." />
+                <SectionIntro label="WHO WE ARE" title="Energy that moves Africa forward." body="Zinom connects logistics, retail distribution, gas infrastructure and advisory to support households, transport operators, businesses and communities." />
                 <div className="about-statement"><p>We believe reliable, affordable and cleaner energy is the foundation of economic and social progress — today, and for the generations ahead.</p><Compass aria-hidden="true" /></div>
               </div>
             </Reveal>
@@ -203,21 +203,21 @@ export default function Home() {
             <Reveal className="purpose-grid">
               <article className="purpose-card purpose-card--deep">
                 <p className="card-kicker">Our vision</p>
-                <h3>To be Nigeria’s most trusted integrated energy company.</h3>
+                <h3>To be Africa’s most trusted integrated energy company.</h3>
                 <p>Powering homes, businesses and communities with reliable, cleaner energy, today and for generations to come.</p>
               </article>
               <article className="purpose-card purpose-card--light">
                 <p className="card-kicker">Our mission</p>
                 <h3>Safe, accessible and affordable energy.</h3>
-                <p>Moving products efficiently, operating modern retail and gas stations, and guiding clients to smarter decisions — with integrity, innovation and commitment to Nigeria’s cleaner-energy transition.</p>
+                <p>Moving products efficiently, operating modern retail and gas stations, and guiding clients to smarter decisions — with integrity, innovation and commitment to Africa’s cleaner-energy transition.</p>
               </article>
             </Reveal>
 
             <Reveal className="values-wrap">
               <div className="values-heading"><span>Our core values</span><span>Principles in practice</span></div>
               <div className="values-grid">
-                {values.map(([title, description], index) => (
-                  <article key={title}><span>0{index + 1}</span><h3>{title}</h3><p>{description}</p></article>
+                {values.map(({ title, description, Icon }) => (
+                  <article key={title}><Icon aria-hidden="true" /><h3>{title}</h3><p>{description}</p></article>
                 ))}
               </div>
             </Reveal>
@@ -274,7 +274,7 @@ export default function Home() {
             <Reveal><SectionIntro label="OUR LEADERSHIP" title={<><span className="leadership-title__line">Experience grounded</span>{" "}<span className="leadership-title__line leadership-title__second">in execution.</span></>} body="A multidisciplinary team bringing together downstream energy, finance, commercial strategy, engineering, HSE and corporate administration." /></Reveal>
             <div className="leadership-list">
               {leaders.map((leader, index) => (
-                <Reveal key={leader.name} className="leader-row"><span className="leader-row__number">0{index + 1}</span><Image className="leader-row__portrait" src={leader.image} alt={leader.alt} width={128} height={128} sizes="(max-width: 820px) 52px, 64px" /><div className="leader-row__identity"><h3>{leader.name}</h3><p>{leader.role}</p></div><p className="leader-row__bio">{leader.bio}</p><p className="leader-row__expertise">{leader.expertise}</p></Reveal>
+                <Reveal key={leader.name} className="leader-row"><span className="leader-row__number">0{index + 1}</span><Image className="leader-row__portrait" src={leader.image} alt={leader.alt} width={248} height={288} sizes="(max-width: 560px) 88px, (max-width: 820px) 96px, 124px" quality={95} /><div className="leader-row__identity"><h3>{leader.name}</h3><p>{leader.role}</p></div><p className="leader-row__bio">{leader.bio}</p><p className="leader-row__expertise">{leader.expertise}</p></Reveal>
               ))}
             </div>
           </div>
@@ -284,9 +284,9 @@ export default function Home() {
           <Image src="/images/zinom-advisory-future.png" alt="Illustrative energy professionals overlooking industrial and cleaner-energy infrastructure" width={1792} height={1024} sizes="100vw" />
           <div className="progress-section__veil" />
           <div className="shell progress-section__content">
-            <Reveal><SectionIntro label="OUR PATH OF PROGRESS" title="Powering the next phase of Nigeria’s energy future." /></Reveal>
+            <Reveal><SectionIntro label="OUR PATH OF PROGRESS" title="Powering the next phase of Africa’s energy future." /></Reveal>
             <Reveal className="timeline">
-              {[["Today", "Reliable haulage, retail fuel supply and energy advisory."], ["Next", "Expanding the outlet and LPG/CNG station network across Nigeria."], ["The future", "A leading integrated, cleaner-energy company for a growing nation."]].map(([stage, copy], index) => (
+              {[["Today", "Reliable haulage, retail fuel supply and energy advisory."], ["Next", "Expanding the outlet and LPG/CNG station network across Africa."], ["The future", "A leading integrated, cleaner-energy company for a growing continent."]].map(([stage, copy], index) => (
                 <article key={stage}><span>0{index + 1}</span><p className="card-kicker">{stage}</p><h3>{copy}</h3></article>
               ))}
             </Reveal>
@@ -315,7 +315,7 @@ export default function Home() {
           <div className="footer-nav"><p>Explore</p><a href="#business">Business</a><a href="#capabilities">Capabilities</a><a href="#about">About</a><a href="#leadership">Leadership</a></div>
           <div className="footer-nav"><p>Connect</p><a href="mailto:hello@zinomenergies.com">hello@zinomenergies.com</a><a href="mailto:zinomenergies@gmail.com">zinomenergies@gmail.com</a><a href="https://www.zinomenergies.com">www.zinomenergies.com</a></div>
         </div>
-        <div className="shell footer-legal"><span>© {new Date().getFullYear()} Zinom Energies Ltd</span><span>RC 9905819</span><a href="#top">Back to top ↑</a></div>
+        <div className="shell footer-legal"><span>© {new Date().getFullYear()} Zinom Energies Ltd</span><nav className="footer-legal__links" aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav><a href="#top">Back to top ↑</a></div>
       </footer>
     </>
   );
