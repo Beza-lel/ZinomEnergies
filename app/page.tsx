@@ -33,7 +33,6 @@ const values = [
 
 const businesses = [
   {
-    number: "01",
     title: "Haulage & Logistics",
     description:
       "A dedicated fleet of tankers and trucks moving petroleum products, gas and bulk cargo to stations, plants and end users nationwide.",
@@ -44,11 +43,10 @@ const businesses = [
       "Minerals and general goods haulage",
     ],
     image: "/images/zinom-hero-logistics.png",
-    alt: "Illustrative petroleum tanker trucks on an industrial transport corridor at dusk",
+    alt: "Petroleum tanker trucks on an industrial transport corridor at dusk",
     Icon: Truck,
   },
   {
-    number: "02",
     title: "Retail Fuel Outlets",
     description:
       "Modern Zinom-branded filling stations built on accurate measures, clean product and courteous service.",
@@ -59,11 +57,10 @@ const businesses = [
       "Safe, well-lit forecourts",
     ],
     image: "/images/zinom-retail-gas.png",
-    alt: "Illustrative modern fuel forecourt at blue hour",
+    alt: "Modern fuel forecourt at blue hour",
     Icon: Fuel,
   },
   {
-    number: "03",
     title: "LPG & CNG Gas Stations",
     description:
       "Cleaner, cheaper energy for homes and vehicles — supporting Nigeria’s shift to gas for cooking and transport.",
@@ -74,11 +71,10 @@ const businesses = [
       "Safety education for customers",
     ],
     image: "/images/zinom-retail-gas.png",
-    alt: "Illustrative gas storage and refuelling infrastructure beside a retail station",
+    alt: "Gas storage and refuelling infrastructure beside a retail station",
     Icon: Waves,
   },
   {
-    number: "04",
     title: "Energy Consulting",
     description:
       "Practical advisory for businesses, investors and public institutions navigating Nigeria’s energy landscape.",
@@ -89,7 +85,7 @@ const businesses = [
       "Regulatory and project-structuring support",
     ],
     image: "/images/zinom-advisory-future.png",
-    alt: "Illustrative energy professionals reviewing plans above an industrial facility",
+    alt: "Energy professionals reviewing plans above an industrial facility",
     Icon: BriefcaseBusiness,
   },
 ];
@@ -231,7 +227,7 @@ export default function Home() {
       <SiteHeader />
       <main>
         <section id="top" className="hero" aria-labelledby="hero-title">
-          <Image className="hero__image" src="/images/zinom-hero-logistics.png" alt="Illustrative tanker trucks travelling through an industrial energy corridor at dusk" width={1792} height={1024} priority sizes="100vw" />
+          <Image className="hero__image" src="/images/zinom-hero-logistics.png" alt="Tanker trucks travelling through an industrial energy corridor at dusk" width={1792} height={1024} priority sizes="100vw" />
           <div className="hero__veil" />
           <div className="shell hero__content">
             <div className="hero__copy">
@@ -250,13 +246,7 @@ export default function Home() {
                 <a className="text-link text-link--light" href="#contact">Contact our team <ArrowRight aria-hidden="true" /></a>
               </div>
             </div>
-            <div className="hero__rail" aria-label="Core business lines">
-              {["Retail Fuel", "LPG & CNG", "Haulage", "Advisory"].map((item, index) => (
-                <a key={item} href="#business"><span>0{index + 1}</span>{item}</a>
-              ))}
-            </div>
           </div>
-          <p className="hero__disclosure">Illustrative industry imagery</p>
         </section>
 
         <section id="about" className="section about-section anchor-section">
@@ -282,7 +272,7 @@ export default function Home() {
             </Reveal>
 
             <Reveal className="values-wrap">
-              <div className="values-heading"><span>Our core values</span><span>Principles in practice</span></div>
+              <div className="values-heading"><span>Our core values</span></div>
               <div className="values-grid">
                 {values.map(({ title, description, Icon }) => (
                   <article key={title}><Icon aria-hidden="true" /><h3>{title}</h3><p>{description}</p></article>
@@ -296,11 +286,11 @@ export default function Home() {
           <div className="shell">
             <Reveal><SectionIntro label="OUR BUSINESS" title="One integrated chain, from depot to dispenser." body="Four connected businesses let us control quality, cost and delivery at every step — and serve customers wherever they sit on the energy chain." /></Reveal>
             <div className="business-grid">
-              {businesses.map(({ number, title, description, services, image, alt, Icon }, index) => (
+              {businesses.map(({ title, description, services, image, alt, Icon }, index) => (
                 <Reveal key={title} className={`business-card business-card--${index + 1}`}>
-                  <figure className="business-card__media"><Image src={image} alt={alt} width={1792} height={1024} sizes="(max-width: 820px) 100vw, 50vw" /><span>Illustrative image</span></figure>
+                  <figure className="business-card__media"><Image src={image} alt={alt} width={1792} height={1024} sizes="(max-width: 820px) 100vw, 50vw" /></figure>
                   <div className="business-card__body">
-                    <div className="business-card__topline"><span>{number}</span><Icon aria-hidden="true" /></div>
+                    <div className="business-card__topline"><Icon aria-hidden="true" /></div>
                     <h3>{title}</h3><p>{description}</p>
                     <ul>{services.map((service) => <li key={service}><Check aria-hidden="true" />{service}</li>)}</ul>
                   </div>
@@ -317,10 +307,10 @@ export default function Home() {
 
         <section id="capabilities" className="section capabilities-section anchor-section">
           <div className="shell">
-            <Reveal><div className="capabilities-head"><SectionIntro label="BEYOND OUR CORE" title="Licensed to grow across the energy value chain." body="Our incorporation covers a wider span of energy and allied services — providing room to grow with clients into the industrial and infrastructure space." /><p className="scope-note"><Sparkles aria-hidden="true" /> Registered capabilities and growth areas; not all represent operations at full scale today.</p></div></Reveal>
+            <Reveal><div className="capabilities-head"><SectionIntro label="BEYOND OUR CORE" title="Licensed to grow across the energy value chain." body="Our incorporation covers a wider span of energy and allied services — providing room to grow with clients into the industrial and infrastructure space." /></div></Reveal>
             <div className="capability-list">
-              {capabilities.map(({ title, description, Icon }, index) => (
-                <Reveal key={title} className="capability-row"><span className="capability-row__number">0{index + 1}</span><Icon aria-hidden="true" /><h3>{title}</h3><p>{description}</p><ArrowDownRight aria-hidden="true" className="capability-row__arrow" /></Reveal>
+              {capabilities.map(({ title, description, Icon }) => (
+                <Reveal key={title} className="capability-row"><Icon aria-hidden="true" /><h3>{title}</h3><p>{description}</p><ArrowDownRight aria-hidden="true" className="capability-row__arrow" /></Reveal>
               ))}
             </div>
           </div>
@@ -330,8 +320,8 @@ export default function Home() {
           <div className="shell why-layout">
             <Reveal className="why-heading"><SectionIntro label="WHY PARTNER WITH US" title="Built for reliability. Driven by progress." /><ShieldCheck aria-hidden="true" /></Reveal>
             <div className="reason-grid">
-              {reasons.map(([title, description], index) => (
-                <Reveal key={title} className="reason-item"><span>0{index + 1}</span><h3>{title}</h3><p>{description}</p></Reveal>
+              {reasons.map(([title, description]) => (
+                <Reveal key={title} className="reason-item"><h3>{title}</h3><p>{description}</p></Reveal>
               ))}
             </div>
           </div>
@@ -341,9 +331,8 @@ export default function Home() {
           <div className="shell">
             <Reveal><SectionIntro label="OUR LEADERSHIP" title={<><span className="leadership-title__line">Experience grounded</span>{" "}<span className="leadership-title__line leadership-title__second">in execution.</span></>} body="A multidisciplinary team bringing together downstream energy, finance, commercial strategy, engineering, HSE and corporate administration." /></Reveal>
             <div className="leadership-list">
-              {leaders.map((leader, index) => (
+              {leaders.map((leader) => (
                 <Reveal key={leader.name} className="leader-row">
-                  <span className="leader-row__number">0{index + 1}</span>
                   <Image className="leader-row__portrait" src={leader.image} alt={leader.alt} width={248} height={288} sizes="(max-width: 560px) 88px, (max-width: 820px) 96px, 124px" quality={95} />
                   <div className="leader-row__identity"><h3>{leader.name}</h3><p>{leader.role}</p></div>
                   <p className="leader-row__bio">{leader.bio}</p>
@@ -373,16 +362,15 @@ export default function Home() {
         </section>
 
         <section className="progress-section">
-          <Image src="/images/zinom-advisory-future.png" alt="Illustrative energy professionals overlooking industrial and cleaner-energy infrastructure" width={1792} height={1024} sizes="100vw" />
+          <Image src="/images/zinom-advisory-future.png" alt="Energy professionals overlooking industrial and cleaner-energy infrastructure" width={1792} height={1024} sizes="100vw" />
           <div className="progress-section__veil" />
           <div className="shell progress-section__content">
             <Reveal><SectionIntro label="OUR PATH OF PROGRESS" title="Powering the next phase of Africa’s energy future." /></Reveal>
             <Reveal className="timeline">
-              {[["Today", "Reliable haulage, retail fuel supply and energy advisory."], ["Next", "Expanding the outlet and LPG/CNG station network across Africa."], ["The future", "A leading integrated, cleaner-energy company for a growing continent."]].map(([stage, copy], index) => (
-                <article key={stage}><span>0{index + 1}</span><p className="card-kicker">{stage}</p><h3>{copy}</h3></article>
+              {[["Today", "Reliable haulage, retail fuel supply and energy advisory."], ["Next", "Expanding the outlet and LPG/CNG station network across Africa."], ["The future", "A leading integrated, cleaner-energy company for a growing continent."]].map(([stage, copy]) => (
+                <article key={stage}><p className="card-kicker">{stage}</p><h3>{copy}</h3></article>
               ))}
             </Reveal>
-            <p className="progress-section__disclosure">Illustrative industry imagery · Expansion reflects the company’s stated direction.</p>
           </div>
         </section>
 
@@ -395,7 +383,7 @@ export default function Home() {
             <div className="contact-grid">
               <a href="tel:+2349037137499"><Phone aria-hidden="true" /><span>Call us</span><strong>+234 903 713 7499</strong></a>
               <a href="mailto:hello@zinomenergies.com"><Mail aria-hidden="true" /><span>Write to us</span><strong>hello@zinomenergies.com</strong></a>
-              <div><MapPin aria-hidden="true" /><span>Visit us</span><strong>Flat 1 Water Intake Area, Ungwan Maigero, Kaduna, Nigeria.</strong></div>
+              <div><MapPin aria-hidden="true" /><span>Visit us</span><strong>1 Water Intake Area, Ungwan Maigero, Kaduna, Nigeria.</strong></div>
             </div>
           </div>
         </section>
