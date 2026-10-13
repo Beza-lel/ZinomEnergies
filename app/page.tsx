@@ -120,6 +120,23 @@ const leaders = [
     role: "Founder & Managing Director",
     bio: "A Pharmacist, corporate financier, sales specialist, and energy entrepreneur, Samson leads Zinom’s strategy, partnerships, capital and growth. His background spans downstream petroleum, haulage, corporate finance, healthcare and technology-led ventures.",
     expertise: "Strategy · Capital · Downstream energy",
+    profile: [
+      "Samson founded Zinom Energies Ltd and leads its strategy, partnerships, capital and growth. A pharmacist by training, with a B.Pharm. from Ahmadu Bello University, Zaria, and a Master of Information Technology specialising in Artificial Intelligence, he has built a multidisciplinary career spanning pharmaceuticals, healthcare consulting, hospitality, corporate finance and energy — giving him a practical understanding of how regulated, operations-heavy businesses are built and scaled.",
+      "In the downstream sector he serves as Deputy Managing Director of Malikanci Ventures Limited, a Gombe-based downstream petroleum, haulage and energy company, where his work spans petroleum product supply, haulage and the financing of fuel and coal-transport operations — direct experience that shapes Zinom’s integrated model.",
+      "As Senior Partner at Zinowo Partners Limited, a capital advisory and corporate finance firm with offices in Abuja and Lagos, he leads capital-raise mandates, structured finance and deal facilitation for institutional and private clients in Nigeria and internationally. He is also co-founder of Monizia Finance Inc., an AI-driven student-lending venture, and founder of Zinom Healthcare.",
+    ],
+    highlightsLabel: "Roles at a glance",
+    highlights: [
+      "Founder & Managing Director, Zinom Energies Ltd",
+      "Deputy Managing Director, Malikanci Ventures Ltd — downstream petroleum, haulage & energy",
+      "Senior Partner, Zinowo Partners Ltd — capital advisory & corporate finance",
+      "Co-founder, Monizia Finance Inc. · Founder, Zinom Healthcare",
+    ],
+    facts: [
+      { label: "Education", items: ["Master of Information Technology (Artificial Intelligence) — Miva Open University", "Bachelor of Pharmacy (B.Pharm.) — Ahmadu Bello University, Zaria"] },
+      { label: "In progress", items: ["CFI Financial Modeling & Valuation Analyst (FMVA)", "CFI Business Intelligence & Data Analyst (BIDA)"] },
+      { label: "Expertise", items: ["Capital raising & structured finance", "Downstream petroleum & haulage", "Corporate structuring & governance", "Strategic & commercial partnerships", "Private equity & value creation", "AI & technology in business"] },
+    ],
   },
   {
     name: "Joshua Yashim",
@@ -128,6 +145,23 @@ const leaders = [
     role: "Head, Business Development & Sales",
     bio: "Joshua is a commercial strategist and finance professional driving revenue growth, market development and customer partnerships across petroleum products, gas, haulage and energy services.",
     expertise: "Sales · Market strategy · Analytics",
+    profile: [
+      "Joshua leads business development and sales at Zinom Energies, growing revenue across petroleum products, LPG and CNG, haulage and energy services. He holds a Bachelor’s degree in Business Administration from Ahmadu Bello University, Zaria, and two MBAs — one specialising in Oil and Gas Management and Disaster Management, the other in International Human Resource Management and International Finance.",
+      "He is Business Development and Sales Manager at Malikanci Ventures Limited, a downstream petroleum, haulage and energy company in Gombe, where he wins new customers, off-take agreements and strategic partnerships across Northern Nigeria and beyond, and uses data analytics to steer pricing and sales performance.",
+      "Earlier in his career, he served at the Kaduna State Planning and Budget Commission, rising to Senior Budget Officer, where he monitored SDGs Conditional Grant Scheme projects that delivered primary healthcare centres and boreholes, and prepared departmental strategic plans. As Fraud Detection and Prevention Officer on the World Bank-supported KD-CARES programme, he applied analytics and machine-learning tools to detect fraud and uphold World Bank and anti-graft standards.",
+    ],
+    highlightsLabel: "Career highlights",
+    highlights: [
+      "Initiated the development of an SDGs Dashboard for Kaduna State to track implementation progress",
+      "Part of the team that built Kaduna State’s CKAN open-data platform",
+      "Ex-Fellow, Click-on-Kaduna Data Science Fellowship (2023–2024)",
+      "Meritorious Service Award, Kaduna State Planning and Budget Commission (2019)",
+    ],
+    facts: [
+      { label: "Education", items: ["MBA, Oil & Gas Management and Disaster Management — Xaviers Institute of Business Management Studies, India", "MBA, International HRM and International Finance — Indian School of Business Management and Administration, Hyderabad", "B.Sc. Business Administration — Ahmadu Bello University, Zaria", "Public Financial Management — International Monetary Fund (2020)", "Professional Diploma, Data Analytics — Baze University, Abuja"] },
+      { label: "Expertise", items: ["Sales & customer relationships", "Market strategy & pricing", "Budgeting & financial management", "Fraud prevention & compliance", "Power BI, Python, R, SPSS"] },
+      { label: "Languages", items: ["English · Hausa"] },
+    ],
   },
   {
     name: "Emmanuel Alhamdu",
@@ -136,6 +170,23 @@ const leaders = [
     role: "Head, Health, Safety & Environment",
     bio: "A Chemical Engineer and HSE professional, Emmanuel sets the standards that protect people, customers, assets and communities across depots, stations and fleet operations.",
     expertise: "HSE systems · Risk · Compliance",
+    profile: [
+      "Emmanuel leads health, safety and environment at Zinom Energies, setting the standards that protect our people, customers, assets and communities. A Chemical Engineer, he holds a B.Eng. from Ahmadu Bello University, Zaria, and an M.Eng. in Chemical Engineering specialising in Oil and Gas from the Federal University of Technology, Minna.",
+      "As General Safety Manager at Malikanci Ventures Limited, he develops and enforces HSE policies across depots, retail outlets and the haulage fleet; leads risk assessments and safety audits; runs training, drills and emergency response; and ensures compliance in petroleum handling, storage and transport. Earlier, as Safety Manager at Mota-Engil (January–October 2026), he managed site HSE systems on major engineering and construction projects with a zero-incident focus.",
+      "His wider experience includes Facility Manager at Albarka Healthcare, Sales and Logistics Manager at Global Wellspring Commercial Limited, where he managed inventory, distribution and market strategy, and industrial training at the Kaduna Refining and Petrochemical Company, operating process equipment and sampling product quality.",
+    ],
+    highlightsLabel: "Career highlights",
+    highlights: [
+      "Leads HSE across depots, retail outlets and haulage fleet in the downstream sector",
+      "Site safety leadership on major projects with Mota-Engil (2026)",
+      "Published research: Production and Optimisation of Fuel from Used Tyre Pyrolysis",
+      "Participant, International Conference on Research and Innovations in Engineering, University of Uyo",
+    ],
+    facts: [
+      { label: "Education", items: ["M.Eng. Chemical Engineering (Oil & Gas) — Federal University of Technology, Minna", "B.Eng. Chemical Engineering — Ahmadu Bello University, Zaria"] },
+      { label: "Certifications", items: ["Health, Safety & Environment (HSE) Levels 2 & 3", "Fire and Safety Induction — Kaduna Refining & Petrochemical Company"] },
+      { label: "Expertise", items: ["Risk assessment & hazard identification", "Safety audits & incident investigation", "Petroleum storage & transport compliance", "Emergency response & drills", "Logistics, inventory & stock control", "Truck & fork-lift operation", "SPSS, Excel, Power BI"] },
+    ],
   },
   {
     name: "Grace Togor",
@@ -144,6 +195,23 @@ const leaders = [
     role: "Head, Administration & Corporate Affairs",
     bio: "Grace anchors administration, governance and corporate affairs, overseeing records, reporting, regulatory documentation, stakeholder communication and community programmes.",
     expertise: "Governance · Administration · Community",
+    profile: [
+      "Grace leads administration and corporate affairs at Zinom Energies, overseeing records, reporting, regulatory documentation, stakeholder communication and the company’s community programmes. She brings over five years of experience in administrative operations and service delivery, and a firm commitment to ethics, confidentiality and accountability.",
+      "As Administrative Manager at Zinom Healthcare Ltd (2020–2025), she monitored service delivery and facility operations, prepared operational reports for management and ensured compliance with regulatory, ethical and safeguarding standards. Earlier, as Administrative Officer at Zinom Pharma Ltd, Gombe (2015–2019), she coordinated daily administration, supervised inventory monitoring and improved service turnaround. During national service with NTA Jos Network Centre, she supported editorial research, verification and Hausa–English translation.",
+      "Grace is also co-founder of Monizia Finance Inc., an AI-driven student-lending venture, and a committed community leader in health and environmental causes.",
+    ],
+    highlightsLabel: "Community & leadership",
+    highlights: [
+      "Lead Volunteer, Zinom Foundation — free Hepatitis B screening for over 10,000 people since 2016",
+      "Co-led the planting of 200+ trees in Tumfure, Gombe (2024) with ACRESAL, a World Bank-funded project against desertification",
+      "Volunteer lead with Practical Sampling International (PSI)",
+      "Member, Rotary International",
+    ],
+    facts: [
+      { label: "Education", items: ["MBA, General Administration & Management — Miva Open University (in view)", "Postgraduate Diploma in Management — Ahmadu Bello University, Zaria (2024)", "B.A. English — Gombe State University", "Certificate in General Computing — Federal College of Education, Gombe (2022)"] },
+      { label: "Expertise", items: ["Administration & records management", "Reporting & documentation", "Regulatory compliance & safeguarding", "Inventory monitoring", "Stakeholder & community engagement"] },
+      { label: "Languages", items: ["English · Hausa"] },
+    ],
   },
 ];
 
@@ -274,7 +342,31 @@ export default function Home() {
             <Reveal><SectionIntro label="OUR LEADERSHIP" title={<><span className="leadership-title__line">Experience grounded</span>{" "}<span className="leadership-title__line leadership-title__second">in execution.</span></>} body="A multidisciplinary team bringing together downstream energy, finance, commercial strategy, engineering, HSE and corporate administration." /></Reveal>
             <div className="leadership-list">
               {leaders.map((leader, index) => (
-                <Reveal key={leader.name} className="leader-row"><span className="leader-row__number">0{index + 1}</span><Image className="leader-row__portrait" src={leader.image} alt={leader.alt} width={248} height={288} sizes="(max-width: 560px) 88px, (max-width: 820px) 96px, 124px" quality={95} /><div className="leader-row__identity"><h3>{leader.name}</h3><p>{leader.role}</p></div><p className="leader-row__bio">{leader.bio}</p><p className="leader-row__expertise">{leader.expertise}</p></Reveal>
+                <Reveal key={leader.name} className="leader-row">
+                  <span className="leader-row__number">0{index + 1}</span>
+                  <Image className="leader-row__portrait" src={leader.image} alt={leader.alt} width={248} height={288} sizes="(max-width: 560px) 88px, (max-width: 820px) 96px, 124px" quality={95} />
+                  <div className="leader-row__identity"><h3>{leader.name}</h3><p>{leader.role}</p></div>
+                  <p className="leader-row__bio">{leader.bio}</p>
+                  <p className="leader-row__expertise">{leader.expertise}</p>
+                  <details className="leader-profile">
+                    <summary><span className="leader-profile__read">Read full profile</span><span className="leader-profile__close">Close full profile</span><ArrowDownRight aria-hidden="true" /></summary>
+                    <div className="leader-profile__content">
+                      <div className="leader-profile__story">
+                        <p className="leader-profile__label">Profile</p>
+                        {leader.profile.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+                        <div className="leader-profile__highlights">
+                          <p className="leader-profile__label">{leader.highlightsLabel}</p>
+                          <ul>{leader.highlights.map((item) => <li key={item}>{item}</li>)}</ul>
+                        </div>
+                      </div>
+                      <aside className="leader-profile__facts" aria-label={`${leader.name} qualifications and expertise`}>
+                        {leader.facts.map((group) => (
+                          <section key={group.label}><h4>{group.label}</h4><ul>{group.items.map((item) => <li key={item}>{item}</li>)}</ul></section>
+                        ))}
+                      </aside>
+                    </div>
+                  </details>
+                </Reveal>
               ))}
             </div>
           </div>
